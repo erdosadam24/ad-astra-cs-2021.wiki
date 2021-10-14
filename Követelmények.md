@@ -20,7 +20,7 @@ Elképzelhető lenne egy root felhasználó is, aki az adminisztrátori fiókoka
 |:--:| 
 | *1. Felhasználói Fiókok Kezelése* |
 
-A szolgáltatás elsődleges célja a felhasználók számára lehetőséget biztosítani az animált tartalmak megosztására és böngészésére. Az alkalmazás publikus tartalmak megosztására szolgál, a feltöltött tartalmak publikus formában lesznek elérhetőek és bármely felhasználó megtekintheti ezeket. Megosztással kapcsolatos elvárások és funkcionalitások:
+<p>A szolgáltatás elsődleges célja a felhasználók számára lehetőséget biztosítani az animált tartalmak megosztására és böngészésére. Az alkalmazás publikus tartalmak megosztására szolgál, a feltöltött tartalmak publikus formában lesznek elérhetőek és bármely felhasználó megtekintheti ezeket. Megosztással kapcsolatos elvárások és funkcionalitások:</p>
 
 * CAFF formátumú file feltöltése
 * CAFF formátumú file letöltése
