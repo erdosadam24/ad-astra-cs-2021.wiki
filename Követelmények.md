@@ -18,7 +18,7 @@ Elképzelhető lenne egy root felhasználó is, aki az adminisztrátori fiókoka
 
 ![account-managment drawio](https://user-images.githubusercontent.com/61977074/137314923-96adeae2-b7bd-4418-8332-d5bbea736410.png)
 
-A szolgáltatás elsődleges célja a felhasználók számára lehetőséget biztosítani az animált tartalmak megosztására és böngészésére. Az alkalmazás publikus tartalmak megosztására szolgál, a feltöltött tartalmak publikus formában lesznek elérhetőek és bármely felhasználó megtekintheti ezeket. Megosztással kapcsolatos elvárások, funkcionalitások:
+A szolgáltatás elsődleges célja a felhasználók számára lehetőséget biztosítani az animált tartalmak megosztására és böngészésére. Az alkalmazás publikus tartalmak megosztására szolgál, a feltöltött tartalmak publikus formában lesznek elérhetőek és bármely felhasználó megtekintheti ezeket. Megosztással kapcsolatos elvárások és funkcionalitások:
 
 * CAFF formátumú file feltöltése
 * CAFF formátumú file letöltése
@@ -30,4 +30,4 @@ A szolgáltatás elsődleges célja a felhasználók számára lehetőséget biz
 
 ## Módszertan
 
-A félév során ezt rendszert tervezzük meg és implementáljuk a biztonság kritikus szempontok kiemelt figyelembe vételével. Számos ilyen jellegű rendszer létezik már, amelyek csak az extra funkcionalitásokban különböznek. Viszont az alapvető rendszer számos lehetőséget kínál a támadók számára, így már a tervezési fázisban is biztonság kritikus megközelítést alakamazunk, az UML diagrammok az UMLsec kiterjesztését használják, illetve a biztonsági követelményeket a következő fejezetekben threat modelling-el egészítjük ki.
+A félév során ezt rendszert tervezzük meg és implementáljuk a biztonság kritikus szempontok kiemelt figyelembe vételével. Számos ilyen jellegű rendszer létezik már, amelyek csak az extra funkcionalitásokban különböznek, viszont az alapvető rendszer számos lehetőséget kínál a támadók számára, így már a tervezési fázisban is biztonság kritikus megközelítést alakamazunk. Az UML diagrammok az UMLsec kiterjesztését használják, illetve a biztonsági követelményeket a következő fejezetekben threat modelling-el egészítjük ki. Továbbá alkalmazni fogunk funkcionális és biztonsági tesztelést is.
