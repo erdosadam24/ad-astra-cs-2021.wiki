@@ -22,15 +22,15 @@ A felhasználók Az angular webalkalmazás segítségével fognak interakcióba 
 
 ### Frontend
 
-Angular webalkalmazás ami a felhasználói felületet biztosít
+Angular webalkalmazás ami a felhasználói felületet biztosít.
 
 #### Presentation Layer
 
-A felületet leíró HTML és CSS fájlok ezek határozzák meg a felület kinézetét
+A felületet leíró HTML és CSS fájlok ezek határozzák meg a felület kinézetét.
 
 #### Services
 
-A felhasználói felülettel történő interakciókat kezeli, meghívja az epi kliens megfeleő függvényeit és lekezeli azok válaszait
+A felhasználói felülettel történő interakciókat kezeli, meghívja az epi kliens megfeleő függvényeit és lekezeli azok válaszait.
 
 #### API Client
 
@@ -38,7 +38,7 @@ A szerver Rest API végpontjait reprezentálja az angular alkalmazás számára.
 
 ### Backend
 
-ASP.NET Core REST API alkalmazás ami az angualr kliens Rest APi hívásait feldogozza 
+ASP.NET Core REST API alkalmazás ami az angualr kliens Rest APi hívásait feldogozza .
 
 #### API Controller
 
@@ -46,16 +46,16 @@ A Rest API végpontokat reprezentáló függvéyneket tartalmazza (végpontonké
 
 #### User Manager
 
-Felhasználók registrálációját, bejelentkezését és kijelentkezését megvalósító réteg, feladata hogy a felhasználók állípotát karbantartsa a rendszerben
+Felhasználók registrálációját, bejelentkezését és kijelentkezését megvalósító réteg, feladata hogy a felhasználók állípotát karbantartsa a rendszerben.
 
-#### Business Logic
+#### File Manager
 
-Minden egyéb nem felhasználó kezeléssel kapcsolatos művelet logikai megvalósításáért felelős osztályok öszessége
+Minden egyéb nem felhasználó kezeléssel kapcsolatos művelet logikai megvalósításáért felelős osztályok öszessége.
 
 #### CAFF Processor
 
-CAFF fájlok feldolgozásáért felelős réteg, a szerveren található CAFF fájlokat konkrét feldolgozásának logikáját tartalmazza. C++ nyelven írodott komponens
+CAFF fájlok feldolgozásáért felelős réteg, Feladata hogy a CAFF fájlokból a frontend által megjelenítésre alkalmas adatot állítson elő. C++ nyelven írodott komponens.
 
 #### Data Access Layer
 
-Az adatelérés konkrét módját el absztraháló réteg feladata hogy a felhasználó kezeléssel kapcsolatos adatbázis műveleteket és a CAFF fájlokkal kapcsolatos CAFF Processor műveleteket elvégezze.
+Az adatelérés konkrét módját el absztraháló réteg feladata hogy a felhasználó kezeléssel és a CAFF fájlokkal kapcsolatos adatbázis műveleteket elvégezze.
