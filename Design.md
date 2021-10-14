@@ -46,7 +46,7 @@ A Rest API végpontokat reprezentáló függvéyneket tartalmazza (végpontonké
 
 #### User Manager
 
-Felhasználók registrálációját, bejelentkezését és kijelentkezését megvalósító réteg, feladata hogy a felhasználók állípotát karbantartsa a rendszerben.
+Felhasználók regisztrációját, bejelentkezését és kijelentkezését megvalósító réteg, feladata hogy a felhasználók állípotát karbantartsa a rendszerben.
 
 #### File Manager
 
