@@ -27,8 +27,11 @@ A szolgáltatás elsődleges célja a felhasználók számára lehetőséget biz
 * A feltöltött file-ok böngészése file név alapján
 * Feltöltött file-hoz megjegyzés csatolása
 
-![file-sharing drawio](https://user-images.githubusercontent.com/61977074/137315043-a180ea38-31f5-4df5-8a21-376b20888f65.png)
-)
+
+
+| ![file-sharing drawio](https://user-images.githubusercontent.com/61977074/137315043-a180ea38-31f5-4df5-8a21-376b20888f65.png) | 
+|:--:| 
+| *2. File Kezelése* |
 
 ## Módszertan
 
