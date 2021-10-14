@@ -17,6 +17,7 @@ Alapvető elvárás az ilyen jellegű rendszerektől, hogy a felhasználók kép
 Elképzelhető lenne egy root felhasználó is, aki az adminisztrátori fiókokat ki tudja jelölni, viszont az alkalmazás implementációja során a biztoság kritikus funkciókra fogunk koncentrálni. Egy további szint bevezetése újabb lehetőséget kínálna a támadóknak, így az adminisztrátori fiókok kezelését nem vezetjük ki a felhasználói interface-re.
 
 ![account-managment drawio](https://user-images.githubusercontent.com/61977074/137314923-96adeae2-b7bd-4418-8332-d5bbea736410.png)
+*image_caption*
 
 A szolgáltatás elsődleges célja a felhasználók számára lehetőséget biztosítani az animált tartalmak megosztására és böngészésére. Az alkalmazás publikus tartalmak megosztására szolgál, a feltöltött tartalmak publikus formában lesznek elérhetőek és bármely felhasználó megtekintheti ezeket. Megosztással kapcsolatos elvárások és funkcionalitások:
 
