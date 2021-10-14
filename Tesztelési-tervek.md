@@ -1,4 +1,6 @@
+
 Az tesztelési célja, hogy sérülékenységet találjunk a rendszerben, illetve hogy meggyőződjünk arról, hogy azok a pozitív és negatív követelmények, amit eredetileg  szerettünk volna, hogy a rendszerben legyenek, biztosan a rendszerbe kerültek az implementáció végére.
+
 # Funkcionális tesztelés
 A funkcionális tesztelést integrációs teszttel fogjuk végezni. 
 
