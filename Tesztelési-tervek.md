@@ -2,7 +2,15 @@
 Az tesztelési célja, hogy sérülékenységet találjunk a rendszerben, illetve hogy meggyőződjünk arról, hogy azok a pozitív és negatív követelmények, amit eredetileg  szerettünk volna, hogy a rendszerben legyenek, biztosan a rendszerbe kerültek az implementáció végére.
 
 # Funkcionális tesztelés
-A funkcionális tesztelést integrációs teszttel fogjuk végezni. 
+A funkcionális tesztelést integrációs teszttel fogjuk végezni. Az alábbi funkciókat fogjuk tesztelni: 
+* felhasználó tud regisztrálni
+* felhasználó regisztráció után be tud jelentkezni
+* egy bejelentkezett felhasználó tud file-t feltölteni
+* egy bejelentkezett felhasználó tud adatot módosítani
+* egy bejelentkezett felhasználó tud file-t letölteni
+* adminisztrátor tud nem adminisztrátor fiókot törölni
+* adminisztrátor tudja a fájlokat módosítani
+* adminisztrátor tudja a fájlokat törölni
 
 # Biztonsági tesztelés
 ## Coding standard
