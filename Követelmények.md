@@ -6,20 +6,20 @@ Az elkészítendő alkalmazás egy online áruház szolgáltatásait fogja megva
 
 Alapvető elvárás az ilyen jellegű rendszerektől, hogy a felhasználók képesek legyenek fiókot létrehozni és kezelni, továbbá, hogy az adminisztrátori felhasználók moderálhassák a tartalmakat. Ezek és a további elvárt felhasználói fiókhoz tartozó funkcionalitások a következőek:
 
-• A felhasználó regisztrálhasson 
-• A regisztrált felhasználók azonosíthassák magukat (bejelentkezés)
-• Bejelentkezett felhasználó tudjon file-t megosztani és adatot módosítani
-• Adminisztrátori joggal lehessen nem adminisztrátori fiókot törölni
-• Adminisztrátori joggal lehessen a feltöltött fájlokhoz tartozó adatokat módosítani, moderálni
+* A felhasználó regisztrálhasson 
+* A regisztrált felhasználók azonosíthassák magukat (bejelentkezés)
+* Bejelentkezett felhasználó tudjon file-t megosztani és adatot módosítani
+* Adminisztrátori joggal lehessen nem adminisztrátori fiókot törölni
+* Adminisztrátori joggal lehessen a feltöltött fájlokhoz tartozó adatokat módosítani, moderálni
 
 Elképzelhető lenne egy root felhasználó is, aki az adminisztrátori fiókokat ki tudja jelölni, viszont az alkalmazás implementációja során a biztoság kritikus funkciókra fogunk koncentrálni. Egy további szint bevezetése újabb lehetőséget kínálna a támadóknak, így az adminisztrátori fiókok kezelését nem vezetjük ki a felhasználói interface-re.
 
 A szolgáltatás elsődleges célja a felhasználók számára lehetőséget biztosítani az animált tartalmak megosztására és böngészésére. Az alkalmazás publikus tartalmak megosztására szolgál, a feltöltött tartalmak publikus formában lesznek elérhetőek és bármely felhasználó megtekintheti ezeket. Megosztással kapcsolatos elvárások, funkcionalitások:
 
-• CAFF formátumú file feltöltése
-• CAFF formátumú file letöltése
-• A feltöltött file-ok böngészése file név alapján
-• Feltöltött file-hoz megjegyzés csatolása
+* CAFF formátumú file feltöltése
+* CAFF formátumú file letöltése
+* A feltöltött file-ok böngészése file név alapján
+* Feltöltött file-hoz megjegyzés csatolása
 
 # Módszertan
 
