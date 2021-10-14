@@ -17,7 +17,7 @@ Alapvető elvárás az ilyen jellegű rendszerektől, hogy a felhasználók kép
 Elképzelhető lenne egy root felhasználó is, aki az adminisztrátori fiókokat ki tudja jelölni, viszont az alkalmazás implementációja során a biztoság kritikus funkciókra fogunk koncentrálni. Egy további szint bevezetése újabb lehetőséget kínálna a támadóknak, így az adminisztrátori fiókok kezelését nem vezetjük ki a felhasználói interface-re.
 
 <p align = "center">
-<img src = "https://user-images.githubusercontent.com/61977074/137314923-96adeae2-b7bd-4418-8332-d5bbea736410.png">
+<img src = "https://user-images.githubusercontent.com/61977074/137365417-cef77eba-feaa-48ec-834b-2f51ec57e92d.png">
 </p>
 <p align = "center">
 1. Felhasználói Fiókok Kezelése
@@ -31,7 +31,7 @@ A szolgáltatás elsődleges célja a felhasználók számára lehetőséget biz
 * Feltöltött file-hoz megjegyzés csatolása
 
 <p align = "center">
-<img src = "https://user-images.githubusercontent.com/61977074/137315043-a180ea38-31f5-4df5-8a21-376b20888f65.png">
+<img src = "https://user-images.githubusercontent.com/61977074/137365502-2fa53f6b-8ffe-4611-84c9-0636574506b7.png">
 </p>
 <p align = "center">
 2. File Kezelése
