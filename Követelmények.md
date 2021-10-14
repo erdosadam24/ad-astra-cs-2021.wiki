@@ -1,8 +1,10 @@
-# Bevezetés
+# Tervezési Fázis
+
+## Bevezetés
 
 Az elkészítendő alkalmazás egy online áruház szolgáltatásait fogja megvalósítani, egyedi formátumú tartalmak megosztására és tárolására. A rendszer segítségével a felhasználók CAFF formátumú animált képeket tudnak tárolni és böngészi. Ez a szolgáltatás több rétegű architektúrából fog állni, amelyek hálózati kommunikációval dolgozzák fel a kéréseket. A rendszertől elvért általános felhasználói követelményeket a következő fejezetben lesz kifejtve.
 
-# Funkcionális Követelmények
+## Funkcionális Követelmények
 
 Alapvető elvárás az ilyen jellegű rendszerektől, hogy a felhasználók képesek legyenek fiókot létrehozni és kezelni, továbbá, hogy az adminisztrátori felhasználók moderálhassák a tartalmakat. Ezek és a további elvárt felhasználói fiókhoz tartozó funkcionalitások a következőek:
 
@@ -26,6 +28,6 @@ A szolgáltatás elsődleges célja a felhasználók számára lehetőséget biz
 ![file-sharing drawio](https://user-images.githubusercontent.com/61977074/137315043-a180ea38-31f5-4df5-8a21-376b20888f65.png)
 )
 
-# Módszertan
+## Módszertan
 
 A félév során ezt rendszert tervezzük meg és implementáljuk a biztonság kritikus szempontok kiemelt figyelembe vételével. Számos ilyen jellegű rendszer létezik már, amelyek csak az extra funkcionalitásokban különböznek. Viszont az alapvető rendszer számos lehetőséget kínál a támadók számára, így már a tervezési fázisban is biztonság kritikus megközelítést alakamazunk, az UML diagrammok az UMLsec kiterjesztését használják, illetve a biztonsági követelményeket a következő fejezetekben threat modelling-el egészítjük ki.
