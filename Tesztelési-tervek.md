@@ -1,8 +1,8 @@
 
-Az tesztelési célja, hogy sérülékenységet találjunk a rendszerben, illetve hogy meggyőződjünk arról, hogy azok a pozitív és negatív követelmények, amit eredetileg  szerettünk volna, hogy a rendszerben legyenek, biztosan a rendszerbe kerültek az implementáció végére.
+Az tesztelési célja, hogy sérülékenységet találjunk a rendszerben, illetve hogy meggyőződjünk arról, hogy azok a pozitív és negatív követelmények, amiket eredetileg szerettünk volna, hogy a rendszerünkben teljesüljenek, biztosan a teljesülnek-e az implementáció végére.
 
 # Funkcionális tesztelés
-A funkcionális tesztelést integrációs teszttel fogjuk végezni. Az alábbi funkciókat fogjuk tesztelni: 
+A funkcionális tesztelést integrációs teszttel fogjuk végezni. Az alábbi funkciókat fogjuk ellenőrizni: 
 * felhasználó tud regisztrálni
 * felhasználó regisztráció után be tud jelentkezni
 * egy bejelentkezett felhasználó tud file-t feltölteni
