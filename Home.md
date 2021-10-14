@@ -1,6 +1,7 @@
-## Tasks
+# Tervezési Fázis
 
-| Member | Role |
+## Feladatok
+| Csapat Tag | Szerep |
 | :--- | :---: |
 | Nagy Benedek | Use Case |
 | Erdős Ádám | Threat, Risk, Vulnerability Analysis |
