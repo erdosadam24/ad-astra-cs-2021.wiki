@@ -4,15 +4,15 @@
 
 A rendszer architektúrális szempontból két fő részből fog állni:
 
-* ASP.NET Core REST API mint szerver
-* Angualr webalkalmazás mint kliens
+* szerver alkalmazás ami REST Api felületet nyújt a műveletek elvégzésére
+* Webalkalmazás ami felhasználói felületet nyújt
 
-A felhasználók Az angular webalkalmazás segítségével fognak interakcióba lépni a rendszerrel, ahol bejelentkezés után böngészhetnek a képek között, le és feltölthetnek képeket illetve megjegyzéseket fűzhetnek hozzájuk. A Kliens és a szerver között a kommunikáció REST Api interfész segítszégével Https kommunikáció formájában valósul meg. A szerver a beérkezett http kéréseket feldolgozza, végrehajtja a megfelelő műveletet és elküldi a választ a kliensnek.
+A felhasználók a webalkalmazás segítségével fognak interakcióba lépni a rendszerrel, ahol bejelentkezés után böngészhetnek a képek között, le és feltölthetnek képeket illetve megjegyzéseket fűzhetnek hozzájuk. A Kliens és a szerver között a kommunikáció REST Api interfész segítszégével Https kérések és válaszok formájában valósul meg. A szerver a beérkezett http kéréseket feldolgozza, végrehajtja a megfelelő műveletet és elküldi a választ a kliensnek.
 
 ## Komponens diagram
 
 <p align = "center">
-<img src = "ComponentDiagram.png">
+<img src = "ComponentDiagramV2.png">
 </p>
 <p align = "center">
 1. Komponens Diagram
@@ -20,42 +20,18 @@ A felhasználók Az angular webalkalmazás segítségével fognak interakcióba 
 
 ## Komponensek leírása
 
-### Frontend
+### User Manager
 
-Angular webalkalmazás ami a felhasználói felületet biztosít.
+Felhasználók regisztrációját, bejelentkezését, azonosítását és kijelentkezését megvalósító réteg, feladata hogy a felhasználók állapotát karbantartsa a rendszerben. 
 
-#### Presentation Layer
+### File Manager
 
-A felületet leíró HTML és CSS fájlok ezek határozzák meg a felület kinézetét.
+A CAFF fájlokkal kapcsolatos múveleteket végző komponens. A fájlok feltöltésének, letöltésének, megjegyzések hozzáadásának és fájlok törlésének logikáját valósítja meg. Amikor olyan kérés érkezik hozzá amit csak azonosított felhasználó végezhet el, a User Managerhez fordul és a felhasználó azonosítását kéri.
 
-#### Services
+### CAFF Processor
 
-A felhasználói felülettel történő interakciókat kezeli, meghívja az epi kliens megfeleő függvényeit és lekezeli azok válaszait.
+CAFF fájlok feldolgozásáért felelős réteg, Feladata hogy a CAFF fájlokból a felhasználói felületen megjelenítésre alkalmas adatot állítson elő. C++ nyelven írodott komponens.
 
-#### API Client
+### Data Access Layer
 
-A szerver Rest API végpontjait reprezentálja az angular alkalmazás számára. API végpontonként egy-egy függvényt tartalmaz aminek meghívásakor elindul a http kérés a megfelelő API végpont felé majd a függvény visszatér a szerver válaszával.
-
-### Backend
-
-ASP.NET Core REST API alkalmazás ami az angualr kliens Rest APi hívásait feldogozza .
-
-#### API Controller
-
-A Rest API végpontokat reprezentáló függvéyneket tartalmazza (végpontonként egy-egy függvény). AMikor egy végpontot meghívnak a neki megfelelő Controller függvény elindul, meghívja a szükséges Üzleti logikai réteg beli függvényeket majd visszatér az eredménnyel ami elküldésre kelrül a kliens felé.
-
-#### User Manager
-
-Felhasználók regisztrációját, bejelentkezését és kijelentkezését megvalósító réteg, feladata hogy a felhasználók állípotát karbantartsa a rendszerben.
-
-#### File Manager
-
-Minden egyéb nem felhasználó kezeléssel kapcsolatos művelet logikai megvalósításáért felelős osztályok öszessége.
-
-#### CAFF Processor
-
-CAFF fájlok feldolgozásáért felelős réteg, Feladata hogy a CAFF fájlokból a frontend által megjelenítésre alkalmas adatot állítson elő. C++ nyelven írodott komponens.
-
-#### Data Access Layer
-
-Az adatelérés konkrét módját el absztraháló réteg feladata hogy a felhasználó kezeléssel és a CAFF fájlokkal kapcsolatos adatbázis műveleteket elvégezze.
+Az adatelérés konkrét módját el absztraháló réteg. Feladata hogy a felhasználó kezeléssel és a CAFF fájlokkal kapcsolatos adatbázis műveleteket elvégezze. Tartalmazza az adatbázist magát is.
