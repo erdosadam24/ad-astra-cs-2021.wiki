@@ -43,12 +43,13 @@ Az adatelérés konkrét módját el absztraháló réteg. Feladata hogy a felha
 
 #### Regisztráció 
 Szereplők: 
-    1. User Manager
-    2. Data Access Layer
+1. User Manager
+2. Data Access Layer
+
 Esetek:
-    * létező felhasználó -> kérés elutásítása
-    * nem létező felhasználó és biztonságos jelszó -> kérés elfogadása + felhasználó létrehozása
-    * nem létező felhasználó és nem biztonságos jelszó -> kérés elutasítása
+* létező felhasználó -> kérés elutásítása
+* nem létező felhasználó és biztonságos jelszó -> kérés elfogadása + felhasználó létrehozása
+* nem létező felhasználó és nem biztonságos jelszó -> kérés elutasítása
 <p align = "center">
 <img src = "regisztracio.png">
 </p>
@@ -58,12 +59,13 @@ Esetek:
 
 #### Bejelentkezés
 Szereplők: 
-    1. User Manager
-    2. Data Access Layer
+1. User Manager
+2. Data Access Layer
+
 Esetek:
-    * létező felhasználó jó jelszó -> kérés elfogadása
-    * létező felhasználó rossz jelszó -> kérés elfogadása
-    * nem létező felhasználó -> kérés elutásítása
+* létező felhasználó jó jelszó -> kérés elfogadása
+* létező felhasználó rossz jelszó -> kérés elfogadása
+* nem létező felhasználó -> kérés elutásítása
 <p align = "center">
 <img src = "bejelentkezes.png">
 </p>
@@ -72,12 +74,13 @@ Esetek:
 </p>
 
 #### Fájl keresése 
-Szereplők: 
-    1. File Manager
-    2. Data Access Layer
-    3. CAFF Processor
+Szereplők:
+1. File Manager
+2. Data Access Layer
+3. CAFF Processor
+
 <p align = "center">
-<img src = "file_keresese.png">
+<img src = "file_kereses.png">
 </p>
 <p align = "center">
 4. Fájl keresése Szekvencia Diagram
@@ -85,13 +88,14 @@ Szereplők:
 
 #### Fájl feltölése
 Szereplők: 
-    1. User Manager
-    2. File Manager
-    3. Data Access Layer
+1. User Manager
+2. File Manager
+3. Data Access Layer
+
 Esetek:
-    * jogosult felhasználó megfelelő formátum -> kérés elfogadása
-    * jogosult felhasználó nem megfelelő formátum -> kérés elfogadása
-    * nem jogosult felhasználó -> kérés elutásítása
+* jogosult felhasználó megfelelő formátum -> kérés elfogadása
+* jogosult felhasználó nem megfelelő formátum -> kérés elfogadása
+* nem jogosult felhasználó -> kérés elutásítása
 <p align = "center">
 <img src = "feltoltes.png">
 </p>
@@ -101,12 +105,13 @@ Esetek:
 
 #### Fájl letöltése, hozzászólás hozzáfűzése, fiók törlése adminisztrátor által
 Szereplők: 
-    1. User Manager
-    2. File Manager
-    3. Data Access Layer
+1. User Manager
+2. File Manager
+3. Data Access Layer
+
 Esetek:
-    * jogosult felhasználói kérés -> kérés elfogadása
-     * nem jogosult felhasználói kérés -> kérés elfogadása
+* jogosult felhasználói kérés -> kérés elfogadása
+* nem jogosult felhasználói kérés -> kérés elfogadása
 <p align = "center">
 <img src = "tobbi.png">
 </p>
