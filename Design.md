@@ -100,7 +100,7 @@ Esetek:
 <img src = "feltoltes.png">
 </p>
 <p align = "center">
-3. Fájl feltöltése Szekvencia Diagram
+5. Fájl feltöltése Szekvencia Diagram
 </p>
 
 #### Fájl letöltése, hozzászólás hozzáfűzése, fiók törlése adminisztrátor által
@@ -116,7 +116,7 @@ Esetek:
 <img src = "tobbi.png">
 </p>
 <p align = "center">
-3. Fájl feltöltése Szekvencia Diagram
+6. Fájl feltöltése Szekvencia Diagram
 </p>
 
 
