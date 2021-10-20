@@ -65,7 +65,7 @@ Jelenlegi rendszerünkben a következő asseteket lehet felsorolni:
     <img src="https://user-images.githubusercontent.com/47665647/137790564-8f26a660-3ad4-4dcf-8796-789d03944b81.png"/>
 </p>
 <p align = "center">
-1. Adatfolyam diagram
+3. Adatfolyam diagram
 </p>
 
 ## Támadó modell kidolgozása
@@ -139,7 +139,7 @@ A felhasználók a webalkalmazás segítségével fognak interakcióba lépni a 
 <img src = "https://user-images.githubusercontent.com/47785533/137976728-6d539430-6ee9-4c17-bf55-6baf297316f6.png">
 </p>
 <p align = "center">
-1. Komponens Diagram
+4. Komponens Diagram
 </p>
 
 ## Komponensek leírása
@@ -178,7 +178,7 @@ Esetek:
 <img src = "regisztracio.png">
 </p>
 <p align = "center">
-2. Regisztáció Szekvencia Diagram
+5. Regisztáció Szekvencia Diagram
 </p>
 
 #### Bejelentkezés
@@ -194,7 +194,7 @@ Esetek:
 <img src = "bejelentkezes.png">
 </p>
 <p align = "center">
-3. Bejelentkezés Szekvencia Diagram
+6. Bejelentkezés Szekvencia Diagram
 </p>
 
 #### Fájl keresése 
@@ -207,7 +207,7 @@ Szereplők:
 <img src = "file_kereses.png">
 </p>
 <p align = "center">
-4. Fájl keresése Szekvencia Diagram
+7. Fájl keresése Szekvencia Diagram
 </p>
 
 #### Fájl feltölése
@@ -224,7 +224,7 @@ Esetek:
 <img src = "feltoltes.png">
 </p>
 <p align = "center">
-5. Fájl feltöltése Szekvencia Diagram
+8. Fájl feltöltése Szekvencia Diagram
 </p>
 
 #### Fájl letöltése, hozzászólás hozzáfűzése, fiók törlése adminisztrátor által
@@ -240,7 +240,7 @@ Esetek:
 <img src = "tobbi.png">
 </p>
 <p align = "center">
-6. Fájl feltöltése Szekvencia Diagram
+9. Fájl feltöltése Szekvencia Diagram
 </p>
 
 # Tesztelés
