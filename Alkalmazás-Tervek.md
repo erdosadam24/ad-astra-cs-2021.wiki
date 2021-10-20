@@ -277,3 +277,15 @@ A frontend-hez pedig ezt az automata statikus elemzőt fogjuk használni: https:
 A natív CAFF parser-ünket nem csak statikusan, hanem dinamikusan is fogjuk tesztelni. A dinamikus elemzés célja, hogy az alkalmazás futtatása közben találjunk hibákat, itt a statikus elemzéssel ellentétben el tudunk érni futás idejű információkat. A dinamikus elemzés előnye, hogy nincs false positive eredmény, hiszen azok a hibák, amik futás közben keletkeznek, azok biztosan léteznek. A dinamukus tesztelés egyik módja a fuzzolás, ahol az alkalmazást véletlenszerű bemenetekkel bombázzuk, az alkalmazásunk tesztelésénél ezt a módszert fogjuk használni.
 
 Ehhez az afl parser tool-t fogjuk használni. Ez úgy működik, hogy a parsolás folyamatát ciklusokra osztja, majd minden ciklust módosítja és azzal futtatja tovább az alkalmazást. Az első ciklushoz meg kell adni működő bemenetet. A dinamikus elemzés végére meg fogjuk tudni, hogy hány db crash-t és hány db timeout-ot sikerült elérni a tesztelés alatt, illetve megadja, hogy pontosan milyen bemenetekre nem működött az alkalmazás.
+
+# Feladatosítás
+
+Az alkalmazás tervek megvalósítását feladatkörökre bontottuk, amelyet az alábbi táblázat szerinti felelősök készítettek el. Az elkészült fejezeteket a csapat összes tagja ellenőrizte. Az egyszerű szerkesztés érdekében (konkurens-en is lehessen dolgozni) az 5 szétválasztott fejezetet külön wiki oldalakon valósítottuk meg, amelyet végül az Alkalmazás Tervek oldalra másoltunk.
+
+| Csapat Tag | Szerep |
+| :--- | :---: |
+| Nagy Benedek | Requirements |
+| Erdős Ádám | Threat, Risk, Vulnerability Analysis |
+| Fehérvári Attila Dávid | Design |
+| Csuha Júlia Borbála | Design - Sequence Diagram |
+| Hartung Éva | Testing |
