@@ -12,7 +12,7 @@ A felhasználók a webalkalmazás segítségével fognak interakcióba lépni a 
 ## Komponens diagram
 
 <p align = "center">
-<img src = "ComponentDiagramV2.png">
+<img src = "https://user-images.githubusercontent.com/47785533/137976728-6d539430-6ee9-4c17-bf55-6baf297316f6.png">
 </p>
 <p align = "center">
 1. Komponens Diagram
