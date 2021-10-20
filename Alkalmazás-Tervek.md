@@ -175,7 +175,7 @@ Esetek:
 * nem létező felhasználó és biztonságos jelszó -> kérés elfogadása + felhasználó létrehozása
 * nem létező felhasználó és nem biztonságos jelszó -> kérés elutasítása
 <p align = "center">
-<img src = "regisztracio.png">
+<img src = "https://user-images.githubusercontent.com/47665647/138176541-67514107-136b-4a6f-ad50-ee2a32002563.png">
 </p>
 <p align = "center">
 5. Regisztáció Szekvencia Diagram
@@ -191,7 +191,7 @@ Esetek:
 * létező felhasználó rossz jelszó -> kérés elfogadása
 * nem létező felhasználó -> kérés elutásítása
 <p align = "center">
-<img src = "bejelentkezes.png">
+<img src = "https://user-images.githubusercontent.com/47665647/138176544-75908f02-53b6-4284-ba4d-03772bcae406.png">
 </p>
 <p align = "center">
 6. Bejelentkezés Szekvencia Diagram
@@ -204,7 +204,7 @@ Szereplők:
 3. CAFF Processor
 
 <p align = "center">
-<img src = "file_kereses.png">
+<img src = "https://user-images.githubusercontent.com/47665647/138176546-9ba0373b-6b74-422a-9d50-0abb5d439208.png">
 </p>
 <p align = "center">
 7. Fájl keresése Szekvencia Diagram
@@ -221,7 +221,7 @@ Esetek:
 * jogosult felhasználó nem megfelelő formátum -> kérés elfogadása
 * nem jogosult felhasználó -> kérés elutásítása
 <p align = "center">
-<img src = "feltoltes.png">
+<img src = "https://user-images.githubusercontent.com/47665647/138176547-eed1c3e6-bc83-4cf6-8fef-9fb662fe041e.png">
 </p>
 <p align = "center">
 8. Fájl feltöltése Szekvencia Diagram
@@ -237,7 +237,7 @@ Esetek:
 * jogosult felhasználói kérés -> kérés elfogadása
 * nem jogosult felhasználói kérés -> kérés elfogadása
 <p align = "center">
-<img src = "tobbi.png">
+<img src = "https://user-images.githubusercontent.com/47665647/138176550-0a4fa4b3-1160-4cc9-b784-643a36fe2c52.png">
 </p>
 <p align = "center">
 9. Fájl feltöltése Szekvencia Diagram
