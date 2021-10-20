@@ -122,7 +122,7 @@ Ahhoz, hogy a különböző biztonsági követelmények eleget lehessen tenni, b
 - Jelszó policy (a jelszóval szemben támasztott elvárások meghatározása a biztonság növelésének érdekében, pl. jelszó hossza, tartalmazzon számot és/vagy speciális karaktert, milyen sűrűn kell megváltoztatni stb.)
 - Interneten keresztül utazó üzenetek titkosítása
 
-# Design
+# Tervek
 
 ## Architektúra
 
