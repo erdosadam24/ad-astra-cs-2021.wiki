@@ -44,5 +44,32 @@ A további nem részletezett komponensek
 
 ## Komponensek
 
+### Autentikációs Komponens
+A feladat megvalósítása során egy harmadik felhasználói azonosító szerver-t használtunk a felhasználói aututetikáció és autorizáció megvalósítására. Ez a szerver a saját felhasználói felületét szolgálja ki, amelyre az általunk fejlesztett frontend alkalamzás csak átirányít. Az így keletkezett felhasználói felületek számos extra funckionalítással bírnak, így kiegészítve a felhasználói élményt.
+
+![Login](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/login_page.JPG)
+![Registration](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/registration.JPG)
+
+### File Keresési Komponens
+
+A bejelentkezés után a felhasználó a keresési oldalra kerül, ahol filter nélkül betölti az oldal a file-okat egy előnézeti borítóval. A felhasználónak lehetősége van keresni a file-ok között a file név alapján. A felhasználó egy képre kattintva tudja megjeleníteni a file-hoz tartozó részletes nézetett. 
+
+![File Search](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/file_search.JPG)
 
 ## Szolgáltatások
+# Tesztelés
+
+A kliens oldali technológiához használt statikus kód elemző:
+[link](https://www.npmjs.com/package/codelyzer)
+
+## Codealyzer
+
+A Codealyzer során futatott kiemenet számos formázási hibát megjelenített, amelyeket az eszköz képes volt automatiksuan kijavítani. A javítás után hátra maradt veszély forrásokat pedig manuálisan javítottuk.
+
+Az automatikus javítás utáni kimenet:
+
+![After Automatic Fixing](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/codealyzer1.JPG)
+
+A manuális javítás után:
+
+![After manual Fixing](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/codealyzer2.JPG)
