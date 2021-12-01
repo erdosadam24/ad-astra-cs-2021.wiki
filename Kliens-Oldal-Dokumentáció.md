@@ -47,7 +47,10 @@ A további nem részletezett komponensek
 ### Autentikációs Komponens
 A feladat megvalósítása során egy harmadik felhasználói azonosító szerver-t használtunk a felhasználói aututetikáció és autorizáció megvalósítására. Ez a szerver a saját felhasználói felületét szolgálja ki, amelyre az általunk fejlesztett frontend alkalamzás csak átirányít. Az így keletkezett felhasználói felületek számos extra funckionalítással bírnak, így kiegészítve a felhasználói élményt.
 
+Bejelentkezési Oldal:
 ![Login](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/login_page.JPG)
+
+Regisztrációs Oldal:
 ![Registration](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/registration.JPG)
 
 ### File Keresési Komponens
@@ -56,7 +59,27 @@ A bejelentkezés után a felhasználó a keresési oldalra kerül, ahol filter n
 
 ![File Search](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/file_search.JPG)
 
+###  Navigációs link
+
+Az alkalmazás tartalmaz egy navigációs komponenst, amely tartalmaza a főbb oldalakhoz tartozó linkeket. A navigációs sáv azokat az elemeket jeleníti csak meg a felhasználónak, amelye a jelenelegi autentikációnak megfelelően logikus, így például a bejelentkezési funkciókat nem jeleníti meg az azonosított állapothoz. Ezzel azonos módon nem jelenít meg még nem azonosított felhasználóhoz profil és kijelentkezési opciókat. 
+
+További elemei a navigációs sávnak a file keresési, illetve a file feltöltési link.
+
+![Navbar](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/navbar.JPG)
+
+### Felhasználói file-ok megjelenítése
+
+Az alkalmazás szolgáltat az azonosított felhasználók számára egy saját file-ok nézetett. A nézett megjeleníti a feltöltött file nevét és egy linket a részletes megtekintéshez.
+
+![My Files](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/myfiles.JPG)
+
 ## Szolgáltatások
+Az alkalmazás három fő szolgáltatást biztosít, ezek a következőek:
+* Felhasználó Kezelés
+* File Kezelés
+* Komment Kezelés
+
+
 # Tesztelés
 
 A kliens oldali technológiához használt statikus kód elemző:
