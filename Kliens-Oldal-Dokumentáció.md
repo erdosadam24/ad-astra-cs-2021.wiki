@@ -73,12 +73,50 @@ Az alkalmazás szolgáltat az azonosított felhasználók számára egy saját f
 
 ![My Files](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/myfiles.JPG)
 
+### File Feltöltés
+A File Feltöltési komponens felelős a file base64 kódolású szöveges reprezentációjának az előállításáért. A file kódolása után a komponens meghívja a file kezelésért felelős szolgáltatást.
+
+![File Upload](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/file_upload.JPG)
+
 ## Szolgáltatások
 Az alkalmazás három fő szolgáltatást biztosít, ezek a következőek:
+* Autorizációs Modul
 * Felhasználó Kezelés
 * File Kezelés
 * Komment Kezelés
 
+A kliens a szerverrel a HTTPS kérésekkel kommunikál és a Rest szabvány szerinti kéréseket kezel. A szolgáltatások elsődleges feladata a http kérések összeállítása, amelyekre a komponensben feliratkozva küldjük el a kérést a szervernek.
+
+### Autorizációs Modul
+Az Autorizációs Modul feladata a autentikációs szerver-re történő átírányítás és a visszakapott válasz kezeléséért. Az ide tartozó kéréseket a generált kód automatikusan kezeli és meghívja az OIDC klienst, így a többi komponensnek nem szükséges feliratkozni http kérésekre.
+
+### Felhasználó Kezelés
+A felhasználói szolgáltatás komponens felelős az autentikált felhasználóhoz tartozó extra adatok lekérdezéséért, továbbá az alkamazáshoz tartozó szerepkörök feldolgozásáért és ezek megadásáért.
+
+* grantAdmin(userName: string) -> Admin jog megadása egy másik felhasználónak név alapján [Jogosultság: Admin]
+* loadUserInformation() -> Felhasználói információk betöltése [Jogosultság: Azonosított felhasználó]
+* getUserInformation() -> Betöltött felhasználói információk elérése
+* deleteLocalUserInformation() -> Betöltött felhasználói információk törlése
+* isAdmin() -> Betöltött felhasználó adminisztrároi jogainak ellenőrzése
+
+### File Kezelés
+A File kezelő szolgáltatás felelős az alkalmazás legtöbb alapvető funkciójáért. A file-okat base64 kódolású szövegként kapja meg és állítja elő a http kérést a komponens számára. 
+
+* getFileList(query: string) -> File-ok lekérdezése (szűrővel és oldalanként)
+* getMyFileList() -> Bejelentkezett felhasználói file-ok lekrédezése (szűrővel és oldalanként) [Jogosultság: Azonosított felhasználó]
+* getPreviewFile(userName: string, fileName: string) -> File-hoz tartozó részletes nézett betöltése (borítóval és adat nélkül)
+* downloadFile(userName: string, fileName: string) -> File-hoz tartozó részletes nézett betöltése (borító nélkül és adattal) [Jogosultság: Azonosított felhasználó]
+* modifyFile(file: FileData, userName: string, fileName: string) -> File módosítása felhaszálónév és filenév alapján [Jogosultság: Saját file / Admin]
+* deleteFile(author: string, fileName: string) -> File törlésefelhaszálónév és filenév alapján [Jogosultság: Saját file / Admin]
+
+
+
+### Komment Kezelés
+
+Komentek kezelése, a kommentek betöltése nélkül. A kommenteket a részletes file adatok betöltésénél megkapjuk, így erre nem definiáltunk külön végpontot.
+
+* saveComment(comment: AddCommentRequest) -> Komment mentése [Jogosultság: Azonosított felhasználó]
+* removeComment(commentId: number) -> Kommnet törlése [Jogosultság: Saját file / Admin]
 
 # Tesztelés
 
