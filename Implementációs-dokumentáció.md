@@ -20,7 +20,7 @@ Ebben az osztályban ellenőrizzük, hogy megfelelő formátumú Caff elérési 
 ### Ciff osztály
 A könyebb átláthatóság érdekében létrehoztunk egy másik osztályt, ami a Ciff fájt reprezentálja. Itt definiáltuk a `struct`-okat, amik egy Ciff fájl leírásához szükségesek, ezek a `CiffHeader` és a `CiffContent`. A Ciff objektumot egy üres konstruktor segítségével lehet létrehozni.
 
-Az osztálynak egy publikus metódusa van, a  `saveAsImage(const char* path)` ez felel a tényleges bmp formátummá generálásért. A bmp formátum felépítését az alábbi weboldal alapján implementáltuk: [Bmp file format](https://web.archive.org/web/20080912171714/http://www.fortunecity.com/skyscraper/windows/364/bmpffrmt.html)
+Az osztálynak egy publikus metódusa van, a  `saveAsImage(const char* path)`, ez felel a tényleges bmp formátummá generálásért. A bmp formátum felépítését az alábbi weboldal alapján implementáltuk: [Bmp file format](https://web.archive.org/web/20080912171714/http://www.fortunecity.com/skyscraper/windows/364/bmpffrmt.html)
 
 Először definiáltuk a `bmpfileheader` illetve a `bmpfileheader`értékeit. A képt magasságát megszoroztuk -1-gyel, mert különben az elkészült kép fejjel lefelé állt volna. Ezt követően definiáltuk a padding-et, hiszen egy bmp fájlnál egy sorban a bájtok száma 4-gyel osztható kell, hogy legyen. Ezek után már csak az volt hátra, hogy megcseréljük a pixel értékeket, hiszen a bmp formátum-nál a szín leírása kék színnel kezdődik, nem rgb szerint. 
 Abban az esetben, ha nem megfelelő az elérési út, ahova szeretnénk elmenteni a készült képet, akkor hibaüzenetet kapunk.
