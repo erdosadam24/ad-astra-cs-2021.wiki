@@ -1,1 +1,0 @@
-Ez az oldal tartalmazza a projekt implementációs dokumentációját
