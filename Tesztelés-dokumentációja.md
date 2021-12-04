@@ -23,4 +23,4 @@ Ezeket javítottuk, és utána végül már nem adott hibát.
 ![utolso](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/afl_final2.png)
 
 ### Valgrind
-A [valgrind](https://valgrind.org/) nevű eszköz segítségével is végeztünk dinamikus tesztelést. Ezt szintén a gyakorlathoz kiadott VM-en futtattuk, a test_tools/valgrind nevű mappában található `run_valgrind.sh` script segítésével amit ehhez állítottunk össze. Ebben beállítottuk hogy a logokat a test_tools/valgrind/log mappába generálja, ott találhatók a futtatások eredményei. 
+A [valgrind](https://valgrind.org/) nevű eszköz segítségével is végeztünk dinamikus tesztelést. Ezt szintén a gyakorlathoz kiadott VM-en futtattuk, a test_tools/valgrind nevű mappában található `run_valgrind.sh` script segítésével amit ehhez állítottunk össze. Ebben beállítottuk hogy a logokat a test_tools/valgrind/log mappába generálja. Néhány futtatásunk eredménye is ott található.  
