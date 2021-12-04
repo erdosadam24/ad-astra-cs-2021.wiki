@@ -10,6 +10,11 @@ Az első futás során több hibát is találtunk.
 
 ![elso](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/afl_first.png)
 
-Később ezeket javítottuk, és több futtatás után végül már nem adott hibát.
+A hibák nagy része a `main.cpp`-ből kifelejtett try catch block miatt volt. Ezt követően újra lefuttatuk, és már csak 3 új hibát talált, amihez az alábbi ellenőrzéseket írtuk bele a Caff parser-be:
+* Ellenőrizzük, hogy a fájl létrehozójának a neve nem hosszabb, mint a Caff block hossza
+* Ellenőrizzük, hogy nem több pixelt próbálunk-e beolvasni, mint a Caff block hossza
+* Ellenőrizzük, hogy nem hosszabb tag-et próbálunk-e beolvasni, mint a Caff block hossza
+
+Ezeket javítottuk, és utána végül már nem adott hibát. 
 
 ![utolso](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/afl_final2.png)
