@@ -59,6 +59,10 @@ A bejelentkezés után a felhasználó a keresési oldalra kerül, ahol filter n
 
 ![File Search](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/file_search.JPG)
 
+### File részletes nézet
+
+A File-okra kattintva a file keresés oldalon egy részletes nézet jelenik meg a file-ról. A részletes oldalon
+
 ###  Navigációs link
 
 Az alkalmazás tartalmaz egy navigációs komponenst, amely tartalmaza a főbb oldalakhoz tartozó linkeket. A navigációs sáv azokat az elemeket jeleníti csak meg a felhasználónak, amelye a jelenelegi autentikációnak megfelelően logikus, így például a bejelentkezési funkciókat nem jeleníti meg az azonosított állapothoz. Ezzel azonos módon nem jelenít meg még nem azonosított felhasználóhoz profil és kijelentkezési opciókat. 
