@@ -61,7 +61,15 @@ A bejelentkezés után a felhasználó a keresési oldalra kerül, ahol filter n
 
 ### File részletes nézet
 
-A File-okra kattintva a file keresés oldalon egy részletes nézet jelenik meg a file-ról. A részletes oldalon
+A File-okra kattintva a file keresés oldalon egy részletes nézet jelenik meg a file-ról. A részletes oldalon lehetőség van a file-ok letöltésére, módosítására / törlésére (saját file-ok vagy admin joggal rendelekző felhasználók számára), illetve új megjegyzés hozzáfűzésére.
+
+![File Preview](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/file_preview.JPG)
+
+### Kommenek
+
+A file-okhoz a bejelentkezett felhasználó komment tud hozzáadni. Egy komment egy szöveges részből áll és eltárolja a szerző nevét és a létrehozásnak a dátumát.
+
+![Comment](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/comments.JPG)
 
 ###  Navigációs link
 
