@@ -4,4 +4,11 @@
 A [sonarlint](https://www.sonarlint.org/) nevű eszközt használtuk, ami rámutatott egy lehetséges memoryleak-re. Ezt javítottuk a `malloc`-`free` páros használatával, ami elüt a kód többi részétől, de enélkül az elemző szerint fent állna a probléma. A [google/syleguide cpplint](https://github.com/cpplint/cpplint ) javaslatait is figyelembe vettük. Ezen két megközelítés néhol ellentmondott egymásnak, ilyenkor a sonarlint javaslata mellett döntöttünk. A feladat megvalósításához elkerülhetetlen warning-ok bennemaradtak. 
 
 ## Dinamikus tesztelés
-Dinamikus teszteléshez a [google/AFL](https://github.com/google/AFL)-t használtuk. 
+Dinamikus teszteléshez a [google/AFL](https://github.com/google/AFL)-t használtuk. A test_tools/afl mappában megtalálható a `afl_run.sh` nevű srcipt amit a futtáshoz használtunk. Mivel a bemeneti file-ok túl nagyok voltak, ezért nem a gyakorlathoz kiadott VM-en előre telepített afl-et használtuk, hanem újra letöltöttük és a config.h file módosításával beállítottuk hogy megfelelően fusson. 
+Az első futás során több hibát is találtunk.
+
+![elso](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/afl_first.png)
+
+Később ezeket javítottuk, és több futtatás után végül már nem adott hibát.
+
+![utolso](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/afl_final2.png)
