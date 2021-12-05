@@ -23,7 +23,7 @@ Ezeket javítottuk, és utána végül már nem adott hibát.
 ![utolso](https://github.com/erdosadam24/ad-astra-cs-2021/blob/main/documents/afl_final2.png)
 
 ### Valgrind
-A [valgrind](https://valgrind.org/) nevű eszköz segítségével is végeztünk dinamikus tesztelést. Ezt szintén a gyakorlathoz kiadott VM-en futtattuk, a test_tools/valgrind nevű mappában található `run_valgrind.sh` script segítésével amit ehhez állítottunk össze. Ebben beállítottuk hogy a logokat a test_tools/valgrind/log mappába generálja. Néhány futtatásunk eredménye is ott található. Az első futása során 11 hibát talált, ezek leginkább a c++-ban használható `new` kulcsszó használata miatt következett be, hiszen ezen memóriafoglalást nem követte a memória-felszabadítás.
+A [valgrind](https://valgrind.org/) nevű eszköz segítségével is végeztünk dinamikus tesztelést. Ezt szintén a gyakorlathoz kiadott VM-en futtattuk, a test_tools/valgrind nevű mappában található `run_valgrind.sh` script segítésével amit ehhez állítottunk össze. Ebben beállítottuk hogy a logokat a test_tools/valgrind/log mappába generálja. Néhány futtatásunk eredménye is ott található. Az első futása során 11 hibát talált, ezek leginkább a c++-ban használható `new` kulcsszó használata miatt következett be, hiszen ezen memóriafoglalást nem követte a memória-felszabadítás. Ezen hibákat javítottuk és az újrafuttás után már kevesebb hibát találtunk.
 
 # Authentikáció tesztelése
 
